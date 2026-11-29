@@ -1,0 +1,30 @@
+﻿# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Private datasets and translations
+data/
+translations_recovered/
+*.csv
+
+# Model checkpoints and generated outputs
+models/
+results/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
