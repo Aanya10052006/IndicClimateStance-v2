@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+model/
+data/
+input.csv
+output_*.csv
+checkpoints/

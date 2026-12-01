@@ -1,0 +1,18 @@
+digraph Architecture {
+  graph [rankdir=TB, bgcolor="white", pad=0.3, nodesep=0.4, ranksep=0.32, fontname="DejaVu Sans",
+         label="Indic Climate Stance · Multilingual DistilBERT", labelloc=t, fontsize=21];
+  node [shape=box, style="rounded,filled", fillcolor="#edf7f3", color="#3a6a5b", fontname="DejaVu Sans", fontsize=12, margin="0.20,0.11"];
+  edge [color="#446458", arrowsize=0.75];
+  text [label="Input statement\nHindi or Bengali evaluation text"];
+  tokenizer [label="Multilingual cased WordPiece tokenizer\nSpecial tokens, truncate to 128 tokens"];
+  inputs [label="Token IDs and attention mask"];
+  encoder [label="DistilBERT encoder\n6 transformer layers · 12 attention heads · hidden size 768", fillcolor="#d8f0e6"];
+  head [label="Classification head\nFirst-token hidden state → dense → ReLU → dropout → linear\nDropout is disabled during inference"];
+  logits [label="Three stance logits\n0 Against · 1 Favor · 2 None"];
+  prediction [label="Argmax → predicted label\nSoftmax → displayed scores"];
+  web [label="Web interface\nINT8 ONNX Runtime Web"];
+  csv [label="Batch evaluation\nOriginal ONNX Runtime CPU\nId,label in input order"];
+  text -> tokenizer -> inputs -> encoder -> head -> logits -> prediction;
+  prediction -> {web csv};
+  {rank=same; web; csv;}
+}

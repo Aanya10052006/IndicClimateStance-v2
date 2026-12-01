@@ -1,0 +1,7 @@
+-r requirements.txt
+torch>=2.6,<3
+transformers>=4.48,<5
+scikit-learn>=1.5,<2
+onnx>=1.17,<2
+pandas>=2.2,<3
+deep-translator>=1.11,<2

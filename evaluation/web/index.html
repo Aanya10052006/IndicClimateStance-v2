@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore stance toward climate change in English, Hindi, and Bengali.">
+<title>Indic Climate Stance</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><span class="brand"><span class="mark" aria-hidden="true">◉</span> Indic Climate Stance</span><a href="#evaluation">Model</a></header>
+<main>
+<section class="intro">
+<p class="eyebrow">MULTILINGUAL STANCE ANALYSIS</p>
+<h1>What stance does<br>this text take?</h1>
+<p>Explore whether a statement supports, opposes, or expresses no clear stance toward the claim that climate change is a real concern.</p>
+</section>
+<section class="workspace" aria-label="Stance analyzer">
+<form id="analyzer" class="panel">
+<label for="statement">Statement</label>
+<textarea id="statement" maxlength="2000" rows="5" required placeholder="Enter text in English, Hindi, or Bengali"></textarea>
+<div class="examples"><span>Try an example</span><button type="button" data-example="Climate change is a serious threat to our planet.">English</button><button type="button" data-example="जलवायु परिवर्तन हमारे ग्रह के लिए गंभीर खतरा है।">हिन्दी</button><button type="button" data-example="জলবায়ু পরিবর্তন আমাদের গ্রহের জন্য একটি গুরুতর হুমকি।">বাংলা</button></div>
+<div class="actions"><button id="submit" disabled>Analyze stance</button><span id="count">0 / 2,000</span></div>
+</form>
+<section class="panel result" aria-live="polite">
+<h2>Prediction</h2>
+<p id="status">Checking the inference server…</p>
+<div id="prediction" hidden><strong id="label"></strong><div id="scores"></div><small>Scores are model estimates and have not been calibrated.</small></div>
+</section>
+</section>
+<section id="evaluation" class="evaluation">
+<div><p class="eyebrow">MODEL</p><h2>Multilingual DistilBERT</h2><p>The server scores up to 128 tokens using the exported project checkpoint.</p></div>
+</section>
+</main>
+</body>
+</html>
