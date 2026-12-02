@@ -45,3 +45,12 @@ these rows are in-sample and do not serve as a held-out baseline.
 
 Neither head predicted Against. See the JSON report for class-level results
 and confusion matrices.
+
+## Full fine-tuning results
+
+| Loss | Hindi macro F1 | Hindi Against TP / Favor FP / None FP | Bengali macro F1 | Bengali Against TP / Favor FP / None FP |
+| --- | ---: | ---: | ---: | ---: |
+| Standard | 0.468 | 0/5 / 0 / 0 | 0.459 | 0/5 / 0 / 0 |
+| Weighted | 0.427 | 0/5 / 0 / 0 | 0.439 | 0/5 / 0 / 0 |
+
+The full JSON report includes per-fold and pooled confusion matrices and per-class metrics.
