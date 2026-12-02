@@ -67,3 +67,23 @@ ordinary cross-entropy. All other settings match the full fine-tuning runs.
 | --- | ---: | ---: | ---: | ---: |
 | Hindi | 0.416 | 0/5 | 0.000 | 1 / 0 |
 | Bengali | 0.448 | 0/5 | 0.000 | 1 / 0 |
+
+## Claim and comment input
+
+Append `--with-claim` to the frozen command and use
+`--out docs/distilbert-claim-frozen.json`. Append
+`--with-claim --strategies standard --out docs/distilbert-claim-full.json`
+to the full command, replacing its original output path.
+The second sequence is the fixed Hindi or Bengali translation of the target
+claim. The 128-token budget truncates the comment first. The same learned
+stance labels, base checkpoint, seed, and source-group folds apply. This
+experiment uses supervised stance classification with no NLI label mapping.
+
+| Mode and loss | Language | Macro F1, comment → paired | Against caught, comment → paired | Paired false Against from Favor / None |
+| --- | --- | ---: | ---: | ---: |
+| frozen standard | Hindi | 0.343 → 0.323 | 0/5 → 0/5 | 0 / 0 |
+| frozen standard | Bengali | 0.385 → 0.365 | 0/5 → 0/5 | 0 / 0 |
+| frozen weighted | Hindi | 0.375 → 0.387 | 0/5 → 0/5 | 0 / 0 |
+| frozen weighted | Bengali | 0.395 → 0.396 | 0/5 → 0/5 | 0 / 0 |
+| full standard | Hindi | 0.468 → 0.360 | 0/5 → 0/5 | 0 / 0 |
+| full standard | Bengali | 0.459 → 0.397 | 0/5 → 0/5 | 0 / 0 |

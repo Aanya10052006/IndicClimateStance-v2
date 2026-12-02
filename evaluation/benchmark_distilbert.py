@@ -20,6 +20,10 @@ from checkpoint_gate import LANGUAGES
 
 LABELS = ("AGAINST", "FAVOR", "NONE")
 SEED = 42
+CLAIMS = {
+    "Hindi": "जलवायु परिवर्तन वास्तव में चिंता का विषय है।",
+    "Bengali": "জলবায়ু পরিবর্তন সত্যিই উদ্বেগের বিষয়।",
+}
 
 
 def normalized(text):
@@ -100,6 +104,7 @@ def main():
     parser.add_argument("--mode", choices=("frozen", "full"), default="frozen")
     parser.add_argument("--strategies", nargs="+", choices=("standard", "weighted", "sampler"),
                         default=("standard", "weighted"))
+    parser.add_argument("--with-claim", action="store_true")
     parser.add_argument("--epochs", type=int, default=3)
     parser.add_argument("--threads", type=int, default=4)
     args = parser.parse_args()
@@ -127,7 +132,12 @@ def main():
         ):
             raise ValueError("Train and test overlap.")
     tokenizer = AutoTokenizer.from_pretrained(args.base, local_files_only=True)
-    tokens = tokenizer(texts, max_length=128, truncation=True, padding="max_length", return_tensors="pt")
+    claims = [CLAIMS[language] for language in languages] if args.with_claim else None
+    tokens = tokenizer(
+        texts, text_pair=claims, max_length=128,
+        truncation="only_first" if claims else True,
+        padding="max_length", return_tensors="pt",
+    )
     ids, masks = tokens["input_ids"], tokens["attention_mask"]
     features = (ids, masks)
     if args.mode == "frozen":
@@ -147,6 +157,7 @@ def main():
         "data_sha256": reference["data_sha256"], "label_order": LABELS,
         "versions": {"torch": torch.__version__, "transformers": transformers.__version__, "sklearn": sklearn.__version__},
         "base_hashes": {path.name: digest(path) for path in sorted(args.base.iterdir()) if path.is_file()},
+        "claims": CLAIMS if args.with_claim else None,
         "strategies": {},
     }
     for strategy in args.strategies:
