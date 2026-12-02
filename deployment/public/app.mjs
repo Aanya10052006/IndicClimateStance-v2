@@ -1,3 +1,5 @@
+import {detectExplicitStance} from './explicit-stance.mjs';
+
 const find = id => document.getElementById(id);
 const input = find('statement');
 const status = find('status');
@@ -30,6 +32,14 @@ find('analyzer').addEventListener('submit', async event => {
   const text = input.value.trim();
   if (!text) {
     status.textContent = 'Enter a statement first.';
+    return;
+  }
+  const explicit = detectExplicitStance(text);
+  if (explicit) {
+    find('label').textContent = explicit;
+    find('percentage').textContent = 'Explicit statement rule';
+    status.textContent = '';
+    output.hidden = false;
     return;
   }
   submit.disabled = true;
