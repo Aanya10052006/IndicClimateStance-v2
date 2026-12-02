@@ -1,0 +1,532 @@
+{
+  "runtime": "INT8 ONNX Runtime Web WASM in Node (CPU)",
+  "label_order": [
+    "AGAINST",
+    "FAVOR",
+    "NONE"
+  ],
+  "grid": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "fold_sha256": "830556cf5b137465f337e4895740f1d14e01c5d71bfa057a4c3041400da47e77",
+  "folds": [
+    {
+      "offset": 0.0,
+      "reason": "no grid value meets limits",
+      "languages": {
+        "Hindi": {
+          "before": {
+            "macro_f1": 0.6595744680851063,
+            "against_precision": 0.0,
+            "against_recall": 0.0,
+            "against_tp": 0,
+            "against_support": 1,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                23
+              ]
+            ]
+          },
+          "after": {
+            "macro_f1": 0.6595744680851063,
+            "against_precision": 0.0,
+            "against_recall": 0.0,
+            "against_tp": 0,
+            "against_support": 1,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                23
+              ]
+            ]
+          }
+        },
+        "Bengali": {
+          "before": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 2,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                23
+              ]
+            ]
+          },
+          "after": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 2,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                23
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "offset": 0.0,
+      "reason": "no grid value meets limits",
+      "languages": {
+        "Hindi": {
+          "before": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 2,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                29,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          },
+          "after": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 2,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                29,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          }
+        },
+        "Bengali": {
+          "before": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 1,
+            "against_support": 1,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                29,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          },
+          "after": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 1,
+            "against_support": 1,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                29,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "offset": 0.0,
+      "reason": "no grid value meets limits",
+      "languages": {
+        "Hindi": {
+          "before": {
+            "macro_f1": 0.6551724137931035,
+            "against_precision": 0.0,
+            "against_recall": 0.0,
+            "against_tp": 0,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          },
+          "after": {
+            "macro_f1": 0.6551724137931035,
+            "against_precision": 0.0,
+            "against_recall": 0.0,
+            "against_tp": 0,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          }
+        },
+        "Bengali": {
+          "before": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 2,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          },
+          "after": {
+            "macro_f1": 1.0,
+            "against_precision": 1.0,
+            "against_recall": 1.0,
+            "against_tp": 2,
+            "against_support": 2,
+            "against_fp_favor": 0,
+            "against_fp_none": 0,
+            "confusion_actual_by_predicted": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                22
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "languages": {
+    "Hindi": {
+      "before": {
+        "macro_f1": 0.8507977523481399,
+        "against_precision": 1.0,
+        "against_recall": 0.4,
+        "against_tp": 2,
+        "against_support": 5,
+        "against_fp_favor": 0,
+        "against_fp_none": 0,
+        "confusion_actual_by_predicted": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            0,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            67
+          ]
+        ]
+      },
+      "after": {
+        "macro_f1": 0.8507977523481399,
+        "against_precision": 1.0,
+        "against_recall": 0.4,
+        "against_tp": 2,
+        "against_support": 5,
+        "against_fp_favor": 0,
+        "against_fp_none": 0,
+        "confusion_actual_by_predicted": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            0,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            67
+          ]
+        ]
+      },
+      "against_margin": {
+        "AGAINST": [
+          -2.168,
+          -1.327,
+          0.5478,
+          1.6547,
+          2.9702
+        ],
+        "FAVOR": [
+          4.9513,
+          5.7982,
+          6.0136,
+          6.1636,
+          6.3798
+        ],
+        "NONE": [
+          4.5395,
+          5.4694,
+          5.5493,
+          5.6238,
+          5.777
+        ]
+      }
+    },
+    "Bengali": {
+      "before": {
+        "macro_f1": 1.0,
+        "against_precision": 1.0,
+        "against_recall": 1.0,
+        "against_tp": 5,
+        "against_support": 5,
+        "against_fp_favor": 0,
+        "against_fp_none": 0,
+        "confusion_actual_by_predicted": [
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            67
+          ]
+        ]
+      },
+      "after": {
+        "macro_f1": 1.0,
+        "against_precision": 1.0,
+        "against_recall": 1.0,
+        "against_tp": 5,
+        "against_support": 5,
+        "against_fp_favor": 0,
+        "against_fp_none": 0,
+        "confusion_actual_by_predicted": [
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            67
+          ]
+        ]
+      },
+      "against_margin": {
+        "AGAINST": [
+          -2.4977,
+          -2.3448,
+          -2.2654,
+          -2.122,
+          -1.4137
+        ],
+        "FAVOR": [
+          4.7785,
+          5.8433,
+          6.0847,
+          6.2134,
+          6.3884
+        ],
+        "NONE": [
+          4.1665,
+          5.4547,
+          5.6033,
+          5.6427,
+          5.7904
+        ]
+      }
+    }
+  },
+  "diagnostics": {
+    "screenshot_logits": [
+      -1.3596656322479248,
+      3.6673178672790527,
+      -2.2989907264709473
+    ],
+    "screenshot_against_gap": 5.0269834995269775,
+    "screenshot_label_at_grid_max": "FAVOR",
+    "locked": {
+      "0.0": {
+        "screenshot_prediction": "FAVOR",
+        "prior_correct": 2
+      }
+    }
+  }
+}
