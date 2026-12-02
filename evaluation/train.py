@@ -1,18 +1,19 @@
 """Reproduce the multilingual DistilBERT Experiment 5 training configuration."""
 import argparse
 import csv
+import json
 from pathlib import Path
 
 import torch
-from sklearn.metrics import f1_score
-from torch.utils.data import DataLoader, TensorDataset
+from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
+from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
 from transformers import AutoModelForSequenceClassification, AutoTokenizer, get_linear_schedule_with_warmup, set_seed
 
 MODEL = "distilbert/distilbert-base-multilingual-cased"
 LABELS = {"AGAINST": 0, "FAVOR": 1, "NONE": 2}
 
 
-def load(path, tokenizer, shuffle):
+def load(path, tokenizer):
     with path.open(encoding="utf-8", newline="") as file:
         rows = list(csv.DictReader(file))
     tokens = tokenizer(
@@ -21,13 +22,14 @@ def load(path, tokenizer, shuffle):
     )
     labels = torch.tensor([LABELS[row["label"]] for row in rows])
     dataset = TensorDataset(tokens["input_ids"], tokens["attention_mask"], labels)
-    return DataLoader(dataset, batch_size=8, shuffle=shuffle), labels
+    return dataset, labels
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--out", type=Path, default=Path("checkpoints/distilbert"))
+    parser.add_argument("--balance", choices=["weighted-loss", "sampler"], default="weighted-loss")
     args = parser.parse_args()
     set_seed(42)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -35,12 +37,22 @@ def main():
     model = AutoModelForSequenceClassification.from_pretrained(
         MODEL, num_labels=3, label2id=LABELS, id2label={i: label for label, i in LABELS.items()},
     ).to(device)
-    train, labels = load(args.data / "train.csv", tokenizer, True)
-    validation, _ = load(args.data / "validation.csv", tokenizer, False)
+    train_data, labels = load(args.data / "train.csv", tokenizer)
+    validation_data, _ = load(args.data / "validation.csv", tokenizer)
+    validation = DataLoader(validation_data, batch_size=8)
     counts = torch.bincount(labels, minlength=3)
     if (counts == 0).any():
         parser.error("Every stance class must have at least one training example.")
-    loss_fn = torch.nn.CrossEntropyLoss(weight=(len(labels) / (3 * counts)).sqrt().to(device))
+    sampler = None
+    class_weights = (len(labels) / (3 * counts)).sqrt().to(device)
+    if args.balance == "sampler":
+        sampler = WeightedRandomSampler(
+            counts.double().reciprocal()[labels], num_samples=len(labels), replacement=True,
+            generator=torch.Generator().manual_seed(42),
+        )
+        class_weights = None
+    train = DataLoader(train_data, batch_size=8, sampler=sampler, shuffle=sampler is None)
+    loss_fn = torch.nn.CrossEntropyLoss(weight=class_weights)
     optimizer = torch.optim.AdamW(model.parameters(), lr=3e-5, weight_decay=0.01)
     scheduler = get_linear_schedule_with_warmup(optimizer, 40, 10 * len(train))
     best = -1.0
@@ -66,6 +78,20 @@ def main():
             best = score
             model.save_pretrained(args.out)
             tokenizer.save_pretrained(args.out)
+            report = classification_report(
+                actual, predicted, labels=list(LABELS.values()), target_names=list(LABELS),
+                output_dict=True, zero_division=0,
+            )
+            metrics = {
+                "epoch": epoch + 1,
+                "balance": args.balance,
+                "rows": len(actual),
+                "accuracy": accuracy_score(actual, predicted),
+                "macro_f1": score,
+                "class_report": report,
+                "confusion_matrix": confusion_matrix(actual, predicted, labels=list(LABELS.values())).tolist(),
+            }
+            (args.out / "validation_metrics.json").write_text(json.dumps(metrics, indent=2) + "\n")
 
 
 if __name__ == "__main__":
