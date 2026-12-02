@@ -5,3 +5,5 @@ data/
 input.csv
 output_*.csv
 checkpoints/
+
+.encoder-cache/

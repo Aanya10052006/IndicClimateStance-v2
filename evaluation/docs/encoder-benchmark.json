@@ -1,0 +1,375 @@
+{
+  "label_order": [
+    "AGAINST",
+    "FAVOR",
+    "NONE"
+  ],
+  "seed": 42,
+  "data_sha256": "041bc7c920222484fcf38ba46112a6da3612f7fedff9836f0223f2148c01b0f2",
+  "fold_manifest_sha256": "830556cf5b137465f337e4895740f1d14e01c5d71bfa057a4c3041400da47e77",
+  "grading_model_sha256": "d5e7db45ef0d3dccfed9838f691a13efbd899f954e5bc69d1e9f3164f96aa7fd",
+  "results": {
+    "grading_model_in_sample": {
+      "Bengali": {
+        "report": {
+          "AGAINST": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 67.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            67
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 5,
+          "FAVOR": 85,
+          "NONE": 67
+        },
+        "against_false_positives": 0
+      },
+      "Hindi": {
+        "report": {
+          "AGAINST": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1-score": 0.5714285714285714,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.9770114942528736,
+            "recall": 1.0,
+            "f1-score": 0.9883720930232558,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.9852941176470589,
+            "recall": 1.0,
+            "f1-score": 0.9925925925925926,
+            "support": 67.0
+          },
+          "accuracy": 0.9808917197452229,
+          "macro avg": {
+            "precision": 0.9874352039666441,
+            "recall": 0.7999999999999999,
+            "f1-score": 0.8507977523481399,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.9812782349926573,
+            "recall": 0.9808917197452229,
+            "f1-score": 0.9768947418332695,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            0,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            67
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 2,
+          "FAVOR": 87,
+          "NONE": 68
+        },
+        "against_false_positives": 0
+      }
+    },
+    "standard": {
+      "Bengali": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.7647058823529411,
+            "recall": 0.7647058823529411,
+            "f1-score": 0.7647058823529411,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.7083333333333334,
+            "recall": 0.7611940298507462,
+            "f1-score": 0.7338129496402878,
+            "support": 67.0
+          },
+          "accuracy": 0.7388535031847133,
+          "macro avg": {
+            "precision": 0.49101307189542487,
+            "recall": 0.5086333040678958,
+            "f1-score": 0.4995062773310763,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.7162951167728239,
+            "recall": 0.7388535031847133,
+            "f1-score": 0.727168583604454,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            65,
+            20
+          ],
+          [
+            0,
+            16,
+            51
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 0,
+          "FAVOR": 85,
+          "NONE": 72
+        },
+        "against_false_positives": 0
+      },
+      "Hindi": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.8351648351648352,
+            "recall": 0.8941176470588236,
+            "f1-score": 0.8636363636363636,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.8484848484848485,
+            "recall": 0.835820895522388,
+            "f1-score": 0.8421052631578947,
+            "support": 67.0
+          },
+          "accuracy": 0.8407643312101911,
+          "macro avg": {
+            "precision": 0.5612165612165613,
+            "recall": 0.5766461808604039,
+            "f1-score": 0.5685805422647529,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.8142515658439227,
+            "recall": 0.8407643312101911,
+            "f1-score": 0.8269435894310181,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            76,
+            9
+          ],
+          [
+            0,
+            11,
+            56
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 0,
+          "FAVOR": 91,
+          "NONE": 66
+        },
+        "against_false_positives": 0
+      }
+    },
+    "class_weighted": {
+      "Bengali": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.8055555555555556,
+            "recall": 0.6823529411764706,
+            "f1-score": 0.7388535031847133,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.6708860759493671,
+            "recall": 0.7910447761194029,
+            "f1-score": 0.726027397260274,
+            "support": 67.0
+          },
+          "accuracy": 0.7070063694267515,
+          "macro avg": {
+            "precision": 0.4921472105016409,
+            "recall": 0.4911325724319579,
+            "f1-score": 0.4882936334816625,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.7224305051645212,
+            "recall": 0.7070063694267515,
+            "f1-score": 0.7098495757142611,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            2,
+            58,
+            25
+          ],
+          [
+            4,
+            10,
+            53
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 6,
+          "FAVOR": 72,
+          "NONE": 79
+        },
+        "against_false_positives": 6
+      },
+      "Hindi": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.125,
+            "recall": 0.2,
+            "f1-score": 0.15384615384615385,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.8734177215189873,
+            "recall": 0.8117647058823529,
+            "f1-score": 0.8414634146341463,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.8285714285714286,
+            "recall": 0.8656716417910447,
+            "f1-score": 0.8467153284671532,
+            "support": 67.0
+          },
+          "accuracy": 0.8152866242038217,
+          "macro avg": {
+            "precision": 0.608996383363472,
+            "recall": 0.6258121158911325,
+            "f1-score": 0.6140082989824845,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.830444535308278,
+            "recall": 0.8152866242038217,
+            "f1-score": 0.8218060383467037,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            5,
+            69,
+            11
+          ],
+          [
+            2,
+            7,
+            58
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 8,
+          "FAVOR": 79,
+          "NONE": 70
+        },
+        "against_false_positives": 7
+      }
+    }
+  },
+  "encoder": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "onnx_sha256": "98a01d88b7de996cdea58c32ca71208c09968d143798814b2ea09d3439dc334f",
+    "tokenizer_sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+    "onnx_bytes": 118453870,
+    "median_warm_encode_ms": 11.427584000102797
+  }
+}

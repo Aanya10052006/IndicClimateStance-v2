@@ -58,3 +58,17 @@ python benchmark_cpu.py --data-dir data --out docs/cpu-benchmark.json
 
 The [audit and results](docs/model-audit.md) describe the data, model checksums,
 per-language results, and deployment decision. Keep the evaluation CSV local.
+
+## Reproduce the frozen encoder comparison
+
+Install both `requirements.txt` and `requirements-benchmark.txt`. Download
+`onnx/model_quint8_avx2.onnx` (locally named `model.onnx`) and
+`tokenizer.json` from the pinned [MiniLM revision](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42)
+into a local encoder directory. Keep the grading export under `model/`.
+
+```sh
+python benchmark_encoder.py --data data/leakage_controlled_train.csv --grading-model model --encoder /path/to/encoder --out docs/encoder-benchmark.json
+```
+
+See the [matched-row audit](docs/encoder-audit.md) for results, runtime parity,
+limitations, and rollback details. This experiment does not ship a replacement.
