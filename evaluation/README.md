@@ -72,3 +72,18 @@ python benchmark_encoder.py --data data/leakage_controlled_train.csv --grading-m
 
 See the [matched-row audit](docs/encoder-audit.md) for results, runtime parity,
 limitations, and rollback details. This experiment does not ship a replacement.
+
+## Run the fixed claim and augmentation experiments
+
+Install `requirements-benchmark.txt` and `requirements.txt`. This run used
+ONNX Runtime 1.32.0 and tokenizers 0.23.3. Reuse the frozen encoder from above.
+For NLI, download `config.json`, `onnx/tokenizer.json`, and `onnx/model.onnx`
+from the [pinned NLI revision](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli/tree/0a71e92a985b6e1ad1828cf67ce9c459639c1dca)
+into a local NLI directory, with the files directly in that directory.
+
+```sh
+python benchmark_claim.py --data data/leakage_controlled_train.csv --encoder /path/to/encoder --nli /path/to/nli --cache .encoder-cache --out docs/claim-results.json
+```
+
+See the [protocol and measured results](docs/claim-experiment-protocol.md)
+and the [private annotation workflow](docs/annotation-guide.md).
