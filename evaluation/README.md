@@ -44,3 +44,17 @@ python export_onnx.py checkpoints/distilbert
 Preprocessing expects `ID`, `Language`, `Translated_Tweet`, and `Stance`, normalizes stance strings, and checks for source-ID overlap. The script implements the Experiment 5 configuration. Use the provided Kaggle export for the graded run. A fresh training run can yield different weights.
 
 See [the architecture diagram](docs/architecture.svg) and [the dataset audit](docs/dataset-audit.md).
+
+## Reproduce the CPU comparison
+
+Run from `evaluation/` with Python 3.12. The data directory must contain
+`leakage_controlled_train.csv`, `hindi_translated.csv`, `train.csv`,
+`validation_source.csv`, and `english_final_adjudicated.csv`.
+
+```sh
+python -m pip install -r requirements-benchmark.txt
+python benchmark_cpu.py --data-dir data --out docs/cpu-benchmark.json
+```
+
+The [audit and results](docs/model-audit.md) describe the data, model checksums,
+per-language results, and deployment decision. Keep the evaluation CSV local.
