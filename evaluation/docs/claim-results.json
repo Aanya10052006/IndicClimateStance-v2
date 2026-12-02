@@ -1,0 +1,415 @@
+{
+  "fold_manifest_sha256": "830556cf5b137465f337e4895740f1d14e01c5d71bfa057a4c3041400da47e77",
+  "seed": 42,
+  "results": {
+    "minilm_standard": {
+      "Bengali": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.7647058823529411,
+            "recall": 0.7647058823529411,
+            "f1-score": 0.7647058823529411,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.7083333333333334,
+            "recall": 0.7611940298507462,
+            "f1-score": 0.7338129496402878,
+            "support": 67.0
+          },
+          "accuracy": 0.7388535031847133,
+          "macro avg": {
+            "precision": 0.49101307189542487,
+            "recall": 0.5086333040678958,
+            "f1-score": 0.4995062773310763,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.7162951167728239,
+            "recall": 0.7388535031847133,
+            "f1-score": 0.727168583604454,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            65,
+            20
+          ],
+          [
+            0,
+            16,
+            51
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 0,
+          "FAVOR": 85,
+          "NONE": 72
+        },
+        "against_false_positives": 0
+      },
+      "Hindi": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.8351648351648352,
+            "recall": 0.8941176470588236,
+            "f1-score": 0.8636363636363636,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.8484848484848485,
+            "recall": 0.835820895522388,
+            "f1-score": 0.8421052631578947,
+            "support": 67.0
+          },
+          "accuracy": 0.8407643312101911,
+          "macro avg": {
+            "precision": 0.5612165612165613,
+            "recall": 0.5766461808604039,
+            "f1-score": 0.5685805422647529,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.8142515658439227,
+            "recall": 0.8407643312101911,
+            "f1-score": 0.8269435894310181,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            76,
+            9
+          ],
+          [
+            0,
+            11,
+            56
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 0,
+          "FAVOR": 91,
+          "NONE": 66
+        },
+        "against_false_positives": 0
+      }
+    },
+    "minilm_synthetic": {
+      "Bengali": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.7441860465116279,
+            "recall": 0.7529411764705882,
+            "f1-score": 0.7485380116959064,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.6901408450704225,
+            "recall": 0.7313432835820896,
+            "f1-score": 0.7101449275362319,
+            "support": 67.0
+          },
+          "accuracy": 0.7197452229299363,
+          "macro avg": {
+            "precision": 0.47810896386068347,
+            "recall": 0.494761486684226,
+            "f1-score": 0.48622764641071275,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.6974219781732909,
+            "recall": 0.7197452229299363,
+            "f1-score": 0.7083149117138827,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            64,
+            21
+          ],
+          [
+            0,
+            18,
+            49
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 0,
+          "FAVOR": 86,
+          "NONE": 71
+        },
+        "against_false_positives": 0
+      },
+      "Hindi": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.8588235294117647,
+            "recall": 0.8588235294117647,
+            "f1-score": 0.8588235294117647,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.8055555555555556,
+            "recall": 0.8656716417910447,
+            "f1-score": 0.8345323741007195,
+            "support": 67.0
+          },
+          "accuracy": 0.8343949044585988,
+          "macro avg": {
+            "precision": 0.55479302832244,
+            "recall": 0.5748317237342698,
+            "f1-score": 0.5644519678374947,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.8087402689313518,
+            "recall": 0.8343949044585988,
+            "f1-score": 0.8211061723869313,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            73,
+            12
+          ],
+          [
+            0,
+            9,
+            58
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 0,
+          "FAVOR": 85,
+          "NONE": 72
+        },
+        "against_false_positives": 0
+      }
+    },
+    "nli_fixed": {
+      "Bengali": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.013513513513513514,
+            "recall": 0.2,
+            "f1-score": 0.02531645569620253,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.2,
+            "recall": 0.011764705882352941,
+            "f1-score": 0.022222222222222223,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.48717948717948717,
+            "recall": 0.5671641791044776,
+            "f1-score": 0.5241379310344828,
+            "support": 67.0
+          },
+          "accuracy": 0.25477707006369427,
+          "macro avg": {
+            "precision": 0.23356433356433356,
+            "recall": 0.25964296166227685,
+            "f1-score": 0.19055886965096916,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.3166152433668358,
+            "recall": 0.25477707006369427,
+            "f1-score": 0.23651409265401435,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            48,
+            1,
+            36
+          ],
+          [
+            25,
+            4,
+            38
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 74,
+          "FAVOR": 5,
+          "NONE": 78
+        },
+        "against_false_positives": 73
+      },
+      "Hindi": {
+        "report": {
+          "AGAINST": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "FAVOR": {
+            "precision": 0.3,
+            "recall": 0.03529411764705882,
+            "f1-score": 0.06315789473684211,
+            "support": 85.0
+          },
+          "NONE": {
+            "precision": 0.4178082191780822,
+            "recall": 0.9104477611940298,
+            "f1-score": 0.5727699530516432,
+            "support": 67.0
+          },
+          "accuracy": 0.40764331210191085,
+          "macro avg": {
+            "precision": 0.23926940639269403,
+            "recall": 0.3152472929470295,
+            "f1-score": 0.21197594926282845,
+            "support": 157.0
+          },
+          "weighted avg": {
+            "precision": 0.34072070499956375,
+            "recall": 0.40764331210191085,
+            "f1-score": 0.2786242541852973,
+            "support": 157.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            81
+          ],
+          [
+            0,
+            6,
+            61
+          ]
+        ],
+        "prediction_counts": {
+          "AGAINST": 1,
+          "FAVOR": 10,
+          "NONE": 146
+        },
+        "against_false_positives": 1
+      }
+    }
+  },
+  "encoder": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "onnx_sha256": "98a01d88b7de996cdea58c32ca71208c09968d143798814b2ea09d3439dc334f",
+    "tokenizer_sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+    "onnx_bytes": 118453870,
+    "median_warm_encode_ms": 13.88992549982504
+  },
+  "nli": {
+    "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+    "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+    "license": "MIT",
+    "onnx_bytes": 428127016,
+    "onnx_sha256": "79f8cda2b1230585a95ea0514a6f1bd21c5c986ba0529bb3261213a3e195fa6e",
+    "tokenizer_sha256": "b2116c05e7305eea30394284760789681c5b3440dd4cd9a8c77539da68f9e8a6",
+    "config_sha256": "79862295be1538a947e0f56d495ef8d658c3eaebcfb42c7ad96229d195ca745d",
+    "id2label": {
+      "0": "entailment",
+      "1": "neutral",
+      "2": "contradiction"
+    },
+    "warm_median_ms": 8.661458999995375
+  },
+  "nli_diagnostics": [
+    {
+      "id": "probe-1",
+      "expected": "NONE",
+      "predicted": "NONE"
+    },
+    {
+      "id": "probe-2",
+      "expected": "NONE",
+      "predicted": "NONE"
+    },
+    {
+      "id": "probe-3",
+      "expected": "FAVOR",
+      "predicted": "FAVOR"
+    },
+    {
+      "id": "probe-4",
+      "expected": "NONE",
+      "predicted": "AGAINST"
+    },
+    {
+      "id": "probe-5",
+      "expected": "NONE",
+      "predicted": "AGAINST"
+    },
+    {
+      "id": "probe-6",
+      "expected": "FAVOR",
+      "predicted": "AGAINST"
+    }
+  ]
+}

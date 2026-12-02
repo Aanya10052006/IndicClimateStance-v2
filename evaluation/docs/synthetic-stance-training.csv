@@ -1,0 +1,49 @@
+id,language,label,text,provenance
+syn-Hindi-AGAINST-01,Hindi,AGAINST,जलवायु संबंधी चेतावनियाँ बढ़ा-चढ़ाकर पेश की जाती हैं।,Codex-authored training only
+syn-Hindi-AGAINST-02,Hindi,AGAINST,"बढ़ता वैश्विक तापमान नुकसान की वजह नहीं बनेगा, इस पर घबराना व्यर्थ है।",Codex-authored training only
+syn-Hindi-AGAINST-03,Hindi,AGAINST,जलवायु का बदलना सामान्य उतार-चढ़ाव है जिससे डरने की जरूरत नहीं।,Codex-authored training only
+syn-Hindi-AGAINST-04,Hindi,AGAINST,जलवायु संकट की कहानी मुझे महज अफवाह लगती है।,Codex-authored training only
+syn-Hindi-AGAINST-05,Hindi,AGAINST,बदलते मौसम से भविष्य में कोई गंभीर नुकसान होने वाला नहीं।,Codex-authored training only
+syn-Hindi-AGAINST-06,Hindi,AGAINST,धरती के गर्म होने से मानव जीवन को खतरा बताना एक भ्रम है।,Codex-authored training only
+syn-Hindi-AGAINST-07,Hindi,AGAINST,मुझे जलवायु संकट की आशंका बेबुनियाद लगती है।,Codex-authored training only
+syn-Hindi-AGAINST-08,Hindi,AGAINST,जलवायु पर जताई जा रही चिंता बिल्कुल निराधार है।,Codex-authored training only
+syn-Hindi-FAVOR-01,Hindi,FAVOR,यह दावा गलत है कि जलवायु संकट की चिंता निराधार है।,Codex-authored training only
+syn-Hindi-FAVOR-02,Hindi,FAVOR,"ऊर्जा नीति खराब है, फिर भी बदलती जलवायु से हमारी फसलें खतरे में हैं।",Codex-authored training only
+syn-Hindi-FAVOR-03,Hindi,FAVOR,बाढ़ और सूखे का जोखिम बढ़ना मेरे लिए चेतावनी है।,Codex-authored training only
+syn-Hindi-FAVOR-04,Hindi,FAVOR,"धरती का तापमान बढ़ना असली जोखिम है, इसे मामूली उतार-चढ़ाव कहना गलत है।",Codex-authored training only
+syn-Hindi-FAVOR-05,Hindi,FAVOR,"मुझे इस कर का तरीका सही नहीं लगता, लेकिन जलवायु संकट वास्तविक है।",Codex-authored training only
+syn-Hindi-FAVOR-06,Hindi,FAVOR,अगर अभी तैयारी नहीं की तो गर्मी और बाढ़ से नुकसान होगा।,Codex-authored training only
+syn-Hindi-FAVOR-07,Hindi,FAVOR,जलवायु का जोखिम बढ़ रहा है और तटीय इलाकों को तैयारी करनी चाहिए।,Codex-authored training only
+syn-Hindi-FAVOR-08,Hindi,FAVOR,खतरे को कम करके आंकना समझदारी नहीं है।,Codex-authored training only
+syn-Hindi-NONE-01,Hindi,NONE,रिपोर्ट में एक वक्ता ने जलवायु संकट को अफवाह बताया।,Codex-authored training only
+syn-Hindi-NONE-02,Hindi,NONE,संसद में जलवायु नीति का नया मसौदा पेश किया गया।,Codex-authored training only
+syn-Hindi-NONE-03,Hindi,NONE,मेरी आपत्ति इस कर की दर से है।,Codex-authored training only
+syn-Hindi-NONE-04,Hindi,NONE,समाचार में जलवायु चेतावनियों के बारे में अलग-अलग प्रतिक्रियाएँ दर्ज हैं।,Codex-authored training only
+syn-Hindi-NONE-05,Hindi,NONE,मैंने जलवायु नीति के बजट का दस्तावेज पढ़ा।,Codex-authored training only
+syn-Hindi-NONE-06,Hindi,NONE,एक सर्वेक्षण ने पूछा कि क्या जलवायु जोखिम बढ़ा-चढ़ाकर बताया जाता है।,Codex-authored training only
+syn-Hindi-NONE-07,Hindi,NONE,समिति ने अगले महीने तापमान संबंधी आँकड़े जारी करने की बात कही।,Codex-authored training only
+syn-Hindi-NONE-08,Hindi,NONE,मौसम स्टेशन ने इस वर्ष के आँकड़े अपनी वेबसाइट पर रखे।,Codex-authored training only
+syn-Bengali-AGAINST-01,Bengali,AGAINST,জলবায়ু নিয়ে যে সতর্কবার্তা দেওয়া হচ্ছে তা অতিরঞ্জিত।,Codex-authored training only
+syn-Bengali-AGAINST-02,Bengali,AGAINST,পৃথিবী উষ্ণ হলেও মানুষের বড় ক্ষতি হবে বলে আমি বিশ্বাস করি না।,Codex-authored training only
+syn-Bengali-AGAINST-03,Bengali,AGAINST,"জলবায়ুর পরিবর্তন স্বাভাবিক ওঠানামা, এতে ভয় পাওয়ার দরকার নেই।",Codex-authored training only
+syn-Bengali-AGAINST-04,Bengali,AGAINST,জলবায়ু সংকটের কথা আমার কাছে নিছক গুজব।,Codex-authored training only
+syn-Bengali-AGAINST-05,Bengali,AGAINST,আবহাওয়ার পরিবর্তন ভবিষ্যতে গুরুতর ক্ষতি করবে না।,Codex-authored training only
+syn-Bengali-AGAINST-06,Bengali,AGAINST,"তাপমাত্রা বৃদ্ধি মানুষের জন্য বিপদ বলে যে প্রচার চলছে, তা ভিত্তিহীন।",Codex-authored training only
+syn-Bengali-AGAINST-07,Bengali,AGAINST,জলবায়ু বিপর্যয়ের আশঙ্কাকে আমি অমূলক মনে করি।,Codex-authored training only
+syn-Bengali-AGAINST-08,Bengali,AGAINST,জলবায়ু নিয়ে যে আতঙ্ক ছড়ানো হচ্ছে তার কোনো যৌক্তিক ভিত্তি নেই।,Codex-authored training only
+syn-Bengali-FAVOR-01,Bengali,FAVOR,জলবায়ু সংকটকে গুজব বলা ভুল।,Codex-authored training only
+syn-Bengali-FAVOR-02,Bengali,FAVOR,"এই নীতি পছন্দ নয়, তবু জলবায়ুর পরিবর্তনে ফসলের ক্ষতি সত্যি।",Codex-authored training only
+syn-Bengali-FAVOR-03,Bengali,FAVOR,বন্যা আর খরার ঝুঁকি বাড়ছে বলে আমি উদ্বিগ্ন।,Codex-authored training only
+syn-Bengali-FAVOR-04,Bengali,FAVOR,"পৃথিবীর উষ্ণতা বাড়া বাস্তব ঝুঁকি, একে সামান্য ওঠানামা বলা ভুল।",Codex-authored training only
+syn-Bengali-FAVOR-05,Bengali,FAVOR,"এই করের পদ্ধতি মানি না, কিন্তু জলবায়ু সংকটকে গুরুত্ব দিই।",Codex-authored training only
+syn-Bengali-FAVOR-06,Bengali,FAVOR,এখনই প্রস্তুতি না নিলে দাবদাহ ও বন্যায় ক্ষতি হবে।,Codex-authored training only
+syn-Bengali-FAVOR-07,Bengali,FAVOR,ঝুঁকি বাড়ছে এবং উপকূলবর্তী এলাকায় প্রস্তুতি নেওয়া দরকার।,Codex-authored training only
+syn-Bengali-FAVOR-08,Bengali,FAVOR,জলবায়ুর বিপদকে ছোট করে দেখা উচিত নয়।,Codex-authored training only
+syn-Bengali-NONE-01,Bengali,NONE,প্রতিবেদনে একজন বক্তা জলবায়ু সংকটকে গুজব বলেছেন।,Codex-authored training only
+syn-Bengali-NONE-02,Bengali,NONE,সংসদে জলবায়ু নীতির খসড়া পেশ হয়েছে।,Codex-authored training only
+syn-Bengali-NONE-03,Bengali,NONE,এই করের হার নিয়ে আমার আপত্তি আছে।,Codex-authored training only
+syn-Bengali-NONE-04,Bengali,NONE,সংবাদে জলবায়ু সতর্কবার্তা নিয়ে বিভিন্ন প্রতিক্রিয়া তুলে ধরা হয়েছে।,Codex-authored training only
+syn-Bengali-NONE-05,Bengali,NONE,আমি জলবায়ু নীতির বাজেটের নথি পড়েছি।,Codex-authored training only
+syn-Bengali-NONE-06,Bengali,NONE,একটি সমীক্ষায় জানতে চাওয়া হয়েছে জলবায়ুর ঝুঁকি অতিরঞ্জিত কি না।,Codex-authored training only
+syn-Bengali-NONE-07,Bengali,NONE,কমিটি জানিয়েছে তাপমাত্রার উপাত্ত আগামী মাসে প্রকাশ করবে।,Codex-authored training only
+syn-Bengali-NONE-08,Bengali,NONE,আবহাওয়া কেন্দ্র এই বছরের উপাত্ত ওয়েবসাইটে দিয়েছে।,Codex-authored training only
