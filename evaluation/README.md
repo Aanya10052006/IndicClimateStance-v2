@@ -87,3 +87,7 @@ python benchmark_claim.py --data data/leakage_controlled_train.csv --encoder /pa
 
 See the [protocol and measured results](docs/claim-experiment-protocol.md)
 and the [private annotation workflow](docs/annotation-guide.md).
+
+## Independent evaluation
+
+See [private annotation and scoring](docs/independent-evaluation.md). The workflow preserves both reviewers’ decisions, freezes source groups, and scores only independently resolved rows.
