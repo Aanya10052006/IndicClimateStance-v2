@@ -54,3 +54,16 @@ and confusion matrices.
 | Weighted | 0.427 | 0/5 / 0 / 0 | 0.439 | 0/5 / 0 / 0 |
 
 The full JSON report includes per-fold and pooled confusion matrices and per-class metrics.
+
+## Balanced sampler
+
+Run the full fine-tuning command above with
+`--strategies sampler --out docs/distilbert-sampler.json`.
+The sampler gives every row an inverse training-fold class frequency, draws
+one training-fold's worth of examples with replacement per epoch, and uses
+ordinary cross-entropy. All other settings match the full fine-tuning runs.
+
+| Language | Macro F1 | Against caught | Against precision | False Against from Favor / None |
+| --- | ---: | ---: | ---: | ---: |
+| Hindi | 0.416 | 0/5 | 0.000 | 1 / 0 |
+| Bengali | 0.448 | 0/5 | 0.000 | 1 / 0 |

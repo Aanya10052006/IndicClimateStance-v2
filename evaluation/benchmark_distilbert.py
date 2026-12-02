@@ -1,4 +1,4 @@
-"""Compare ordinary and weighted DistilBERT loss on fixed source-group folds."""
+"""Compare DistilBERT training strategies on fixed source-group folds."""
 import argparse
 import csv
 import hashlib
@@ -13,7 +13,7 @@ import transformers
 from sklearn.metrics import classification_report, confusion_matrix
 from sklearn.model_selection import StratifiedGroupKFold
 from torch import nn
-from torch.utils.data import DataLoader, TensorDataset
+from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
 from transformers import AutoModelForSequenceClassification, AutoTokenizer, set_seed
 
 from checkpoint_gate import LANGUAGES
@@ -46,13 +46,21 @@ def summarize(indices, languages, labels, predictions):
     }
 
 
-def fit(model, dataset, train, weighted, epochs, learning_rate):
+def fit(model, dataset, train, strategy, epochs, learning_rate):
     set_seed(SEED)
-    loader = DataLoader(torch.utils.data.Subset(dataset, train.tolist()), batch_size=8, shuffle=True)
-    counts = torch.bincount(dataset.tensors[-1][train], minlength=3)
+    targets = dataset.tensors[-1][train]
+    counts = torch.bincount(targets, minlength=3)
     if (counts == 0).any():
         raise ValueError("Every training fold needs all three labels.")
-    weights = (len(train) / (3 * counts)).sqrt() if weighted else None
+    sampler = None
+    if strategy == "sampler":
+        sampler = WeightedRandomSampler(
+            counts.double().reciprocal()[targets], len(train), replacement=True,
+            generator=torch.Generator().manual_seed(SEED),
+        )
+    loader = DataLoader(torch.utils.data.Subset(dataset, train.tolist()), batch_size=8,
+                        shuffle=sampler is None, sampler=sampler)
+    weights = (len(train) / (3 * counts)).sqrt() if strategy == "weighted" else None
     loss = nn.CrossEntropyLoss(weight=weights)
     optimizer = torch.optim.AdamW(
         (parameter for parameter in model.parameters() if parameter.requires_grad),
@@ -90,6 +98,8 @@ def main():
     for name in ("data", "base", "reference", "out"):
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--mode", choices=("frozen", "full"), default="frozen")
+    parser.add_argument("--strategies", nargs="+", choices=("standard", "weighted", "sampler"),
+                        default=("standard", "weighted"))
     parser.add_argument("--epochs", type=int, default=3)
     parser.add_argument("--threads", type=int, default=4)
     args = parser.parse_args()
@@ -139,13 +149,13 @@ def main():
         "base_hashes": {path.name: digest(path) for path in sorted(args.base.iterdir()) if path.is_file()},
         "strategies": {},
     }
-    for strategy in ("standard", "weighted"):
+    for strategy in args.strategies:
         predictions = np.full_like(labels, -1)
         fold_reports = []
         for fold, (train, test) in enumerate(folds, 1):
             set_seed(SEED)
             model = FullModel(fresh_model(args.base)) if args.mode == "full" else nn.Linear(hidden_size, 3)
-            fit(model, dataset, train, strategy == "weighted", args.epochs, learning_rate)
+            fit(model, dataset, train, strategy, args.epochs, learning_rate)
             model.eval()
             with torch.inference_mode():
                 for start in range(0, len(test), 8):
