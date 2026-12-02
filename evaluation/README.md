@@ -44,3 +44,13 @@ python export_onnx.py checkpoints/distilbert
 Preprocessing expects `ID`, `Language`, `Translated_Tweet`, and `Stance`, normalizes stance strings, and checks for source-ID overlap. The script implements the Experiment 5 configuration. Use the provided Kaggle export for the graded run. A fresh training run can yield different weights.
 
 See [the architecture diagram](docs/architecture.svg) and [the dataset audit](docs/dataset-audit.md).
+
+## Checkpoint selection floor
+
+Use a fresh `--out` folder for every run. Validation must contain Against
+examples in both Hindi and Bengali. Each epoch records language-level Against
+counts and false positives in `validation_history.json`. Training selects
+the highest macro F1 only among epochs that recover at least one Against
+example in each language. A run with no eligible epoch exits with a diagnostic
+report and produces no new checkpoint. This is a minimum sanity check.
+Release decisions still require an independent evaluation and error analysis.
