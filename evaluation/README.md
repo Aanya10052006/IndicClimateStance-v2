@@ -91,3 +91,41 @@ and the [private annotation workflow](docs/annotation-guide.md).
 ## Independent evaluation
 
 See [private annotation and scoring](docs/independent-evaluation.md). The workflow preserves both reviewers’ decisions, freezes source groups, and scores only independently resolved rows.
+
+## Grading-day rehearsal (Windows PowerShell)
+
+Run from the repository's `evaluation` folder. Use the original Kaggle
+`IndicClimateStance_Deployment.zip`, with its ONNX model, tokenizer and
+config directly inside `model`. Keep the professor's CSV outside Git.
+Set up dependencies once while online.
+
+```powershell
+py -3.12 -m venv .venv
+$Python = ".\.venv\Scripts\python.exe"
+& $Python -m pip install -r requirements.txt
+Expand-Archive -LiteralPath "$env:USERPROFILE\Downloads\IndicClimateStance_Deployment.zip" -DestinationPath .\model
+Get-FileHash .\model\model.onnx -Algorithm SHA256
+```
+
+Compare the hash with [the original export](docs/model-audit.md).
+Optional synthetic rehearsal:
+
+```powershell
+& $Python .\rehearse_grading.py --model-dir .\model
+```
+
+During evaluation, use the exact group ID and the absolute path of the official
+CSV. The output is written in the current directory.
+
+```powershell
+$GroupId = Read-Host "Exact group ID"
+$InputCsv = Read-Host "Full path to the official input.csv"
+& $Python .\predict_csv.py --input $InputCsv --group-id $GroupId --model-dir .\model
+if ($LASTEXITCODE -ne 0) { throw "Prediction failed. Read the error before submitting." }
+```
+
+Use the canonical labels unless the professor provides a different mapping.
+The paired 1,000-row runs documented in PR #2 were byte-identical. This
+branch leaves the grading runner and its artifact intact. No qualifying
+replacement exists because the six independent language-label cells each
+still need 30 adjudicated rows. See the private annotation workflow above.
