@@ -37,7 +37,7 @@ find('analyzer').addEventListener('submit', async event => {
   const explicit = detectExplicitStance(text);
   if (explicit) {
     find('label').textContent = explicit;
-    find('percentage').textContent = 'Explicit statement rule';
+    find('percentage').textContent = 'Rule match · no model score';
     status.textContent = '';
     output.hidden = false;
     return;
@@ -59,8 +59,8 @@ find('analyzer').addEventListener('submit', async event => {
     }
     const winner = scores.reduce((best, next) => next.score > best.score ? next : best);
     find('label').textContent = names[winner.label];
-    find('percentage').textContent = 'Model score ' + percent(winner.score);
-    status.textContent = '';
+    find('percentage').textContent = 'DistilBERT model score ' + percent(winner.score);
+    status.textContent = 'The current model can miss disagreement in Hindi and Bengali.';
     output.hidden = false;
   } catch (error) {
     console.error(error);
