@@ -1,0 +1,882 @@
+{
+  "mode": "frozen",
+  "epochs": 3,
+  "seed": 42,
+  "threads": 2,
+  "learning_rate": 0.001,
+  "fold_manifest_sha256": "830556cf5b137465f337e4895740f1d14e01c5d71bfa057a4c3041400da47e77",
+  "data_sha256": "041bc7c920222484fcf38ba46112a6da3612f7fedff9836f0223f2148c01b0f2",
+  "label_order": [
+    "AGAINST",
+    "FAVOR",
+    "NONE"
+  ],
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "transformers": "5.25.0",
+    "sklearn": "1.8.0"
+  },
+  "base_hashes": {
+    "config.json": "67ab80c9a476e7c2d189cd03f95d297b04bd1d90e99765323af155ab6308960e",
+    "model.safetensors": "fcf002be901b9ad708e0df430b8d18deaa4b3fe3519e24e9017a5ee17ca2c228",
+    "tokenizer.json": "f4a4d5bf7301717e261fafbe26e1eb967f6ba4cb3ae0ab7a29f4642ec229f386"
+  },
+  "strategies": {
+    "standard": {
+      "folds": [
+        {
+          "Hindi": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "FAVOR": {
+                "precision": 0.5490196078431373,
+                "recall": 1.0,
+                "f1-score": 0.7088607594936709,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 1.0,
+                "recall": 0.043478260869565216,
+                "f1-score": 0.08333333333333333,
+                "support": 23.0
+              },
+              "accuracy": 0.5576923076923077,
+              "macro avg": {
+                "precision": 0.5163398692810458,
+                "recall": 0.34782608695652173,
+                "f1-score": 0.2640646976090014,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.7379336349924586,
+                "recall": 0.5576923076923077,
+                "f1-score": 0.41855322947095097,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                22,
+                1
+              ]
+            ]
+          },
+          "Bengali": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.6190476190476191,
+                "recall": 0.9285714285714286,
+                "f1-score": 0.7428571428571429,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 0.6363636363636364,
+                "recall": 0.30434782608695654,
+                "f1-score": 0.4117647058823529,
+                "support": 23.0
+              },
+              "accuracy": 0.6226415094339622,
+              "macro avg": {
+                "precision": 0.41847041847041844,
+                "recall": 0.4109730848861284,
+                "f1-score": 0.3848739495798319,
+                "support": 53.0
+              },
+              "weighted avg": {
+                "precision": 0.603201829616924,
+                "recall": 0.6226415094339622,
+                "f1-score": 0.5711431742508325,
+                "support": 53.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                26,
+                2
+              ],
+              [
+                0,
+                16,
+                7
+              ]
+            ]
+          }
+        },
+        {
+          "Hindi": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.6,
+                "recall": 0.9310344827586207,
+                "f1-score": 0.7297297297297297,
+                "support": 29.0
+              },
+              "NONE": {
+                "precision": 0.75,
+                "recall": 0.2727272727272727,
+                "f1-score": 0.4,
+                "support": 22.0
+              },
+              "accuracy": 0.6226415094339622,
+              "macro avg": {
+                "precision": 0.45,
+                "recall": 0.40125391849529785,
+                "f1-score": 0.37657657657657656,
+                "support": 53.0
+              },
+              "weighted avg": {
+                "precision": 0.6396226415094339,
+                "recall": 0.6226415094339622,
+                "f1-score": 0.5653238143804181,
+                "support": 53.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                27,
+                2
+              ],
+              [
+                0,
+                16,
+                6
+              ]
+            ]
+          },
+          "Bengali": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "FAVOR": {
+                "precision": 0.7222222222222222,
+                "recall": 0.896551724137931,
+                "f1-score": 0.8,
+                "support": 29.0
+              },
+              "NONE": {
+                "precision": 0.8125,
+                "recall": 0.5909090909090909,
+                "f1-score": 0.6842105263157895,
+                "support": 22.0
+              },
+              "accuracy": 0.75,
+              "macro avg": {
+                "precision": 0.5115740740740741,
+                "recall": 0.4958202716823406,
+                "f1-score": 0.4947368421052632,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.7465277777777778,
+                "recall": 0.75,
+                "f1-score": 0.7356275303643726,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                26,
+                3
+              ],
+              [
+                0,
+                9,
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "Hindi": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.5483870967741935,
+                "recall": 0.6071428571428571,
+                "f1-score": 0.576271186440678,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 0.47619047619047616,
+                "recall": 0.45454545454545453,
+                "f1-score": 0.46511627906976744,
+                "support": 22.0
+              },
+              "accuracy": 0.5192307692307693,
+              "macro avg": {
+                "precision": 0.3415258576548899,
+                "recall": 0.3538961038961039,
+                "f1-score": 0.3471291551701485,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.49675056126669026,
+                "recall": 0.5192307692307693,
+                "f1-score": 0.5070798338437282,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                17,
+                11
+              ],
+              [
+                0,
+                12,
+                10
+              ]
+            ]
+          },
+          "Bengali": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.4166666666666667,
+                "recall": 0.35714285714285715,
+                "f1-score": 0.38461538461538464,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 0.35714285714285715,
+                "recall": 0.45454545454545453,
+                "f1-score": 0.4,
+                "support": 22.0
+              },
+              "accuracy": 0.38461538461538464,
+              "macro avg": {
+                "precision": 0.25793650793650796,
+                "recall": 0.27056277056277056,
+                "f1-score": 0.26153846153846155,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.3754578754578755,
+                "recall": 0.38461538461538464,
+                "f1-score": 0.3763313609467456,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                10,
+                18
+              ],
+              [
+                0,
+                12,
+                10
+              ]
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "Hindi": {
+          "report": {
+            "AGAINST": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 5.0
+            },
+            "FAVOR": {
+              "precision": 0.5669291338582677,
+              "recall": 0.8470588235294118,
+              "f1-score": 0.6792452830188679,
+              "support": 85.0
+            },
+            "NONE": {
+              "precision": 0.5666666666666667,
+              "recall": 0.2537313432835821,
+              "f1-score": 0.35051546391752575,
+              "support": 67.0
+            },
+            "accuracy": 0.5668789808917197,
+            "macro avg": {
+              "precision": 0.37786526684164484,
+              "recall": 0.3669300556043313,
+              "f1-score": 0.3432535823121312,
+              "support": 157.0
+            },
+            "weighted avg": {
+              "precision": 0.548762057609041,
+              "recall": 0.5668789808917197,
+              "f1-score": 0.5173272938794776,
+              "support": 157.0
+            }
+          },
+          "matrix": [
+            [
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              72,
+              13
+            ],
+            [
+              0,
+              50,
+              17
+            ]
+          ]
+        },
+        "Bengali": {
+          "report": {
+            "AGAINST": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 5.0
+            },
+            "FAVOR": {
+              "precision": 0.6078431372549019,
+              "recall": 0.7294117647058823,
+              "f1-score": 0.6631016042780749,
+              "support": 85.0
+            },
+            "NONE": {
+              "precision": 0.5454545454545454,
+              "recall": 0.44776119402985076,
+              "f1-score": 0.4918032786885246,
+              "support": 67.0
+            },
+            "accuracy": 0.5859872611464968,
+            "macro avg": {
+              "precision": 0.38443256090314915,
+              "recall": 0.3923909862452444,
+              "f1-score": 0.38496829432219987,
+              "support": 157.0
+            },
+            "weighted avg": {
+              "precision": 0.5618606446631924,
+              "recall": 0.5859872611464968,
+              "f1-score": 0.568881885578137,
+              "support": 157.0
+            }
+          },
+          "matrix": [
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              62,
+              23
+            ],
+            [
+              0,
+              37,
+              30
+            ]
+          ]
+        }
+      }
+    },
+    "weighted": {
+      "folds": [
+        {
+          "Hindi": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "FAVOR": {
+                "precision": 0.5490196078431373,
+                "recall": 1.0,
+                "f1-score": 0.7088607594936709,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 1.0,
+                "recall": 0.043478260869565216,
+                "f1-score": 0.08333333333333333,
+                "support": 23.0
+              },
+              "accuracy": 0.5576923076923077,
+              "macro avg": {
+                "precision": 0.5163398692810458,
+                "recall": 0.34782608695652173,
+                "f1-score": 0.2640646976090014,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.7379336349924586,
+                "recall": 0.5576923076923077,
+                "f1-score": 0.41855322947095097,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                28,
+                0
+              ],
+              [
+                0,
+                22,
+                1
+              ]
+            ]
+          },
+          "Bengali": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.6190476190476191,
+                "recall": 0.9285714285714286,
+                "f1-score": 0.7428571428571429,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 0.6363636363636364,
+                "recall": 0.30434782608695654,
+                "f1-score": 0.4117647058823529,
+                "support": 23.0
+              },
+              "accuracy": 0.6226415094339622,
+              "macro avg": {
+                "precision": 0.41847041847041844,
+                "recall": 0.4109730848861284,
+                "f1-score": 0.3848739495798319,
+                "support": 53.0
+              },
+              "weighted avg": {
+                "precision": 0.603201829616924,
+                "recall": 0.6226415094339622,
+                "f1-score": 0.5711431742508325,
+                "support": 53.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                26,
+                2
+              ],
+              [
+                0,
+                16,
+                7
+              ]
+            ]
+          }
+        },
+        {
+          "Hindi": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.6666666666666666,
+                "recall": 0.4827586206896552,
+                "f1-score": 0.56,
+                "support": 29.0
+              },
+              "NONE": {
+                "precision": 0.5,
+                "recall": 0.7272727272727273,
+                "f1-score": 0.5925925925925926,
+                "support": 22.0
+              },
+              "accuracy": 0.5660377358490566,
+              "macro avg": {
+                "precision": 0.38888888888888884,
+                "recall": 0.4033437826541275,
+                "f1-score": 0.38419753086419756,
+                "support": 53.0
+              },
+              "weighted avg": {
+                "precision": 0.5723270440251572,
+                "recall": 0.5660377358490566,
+                "f1-score": 0.5523969252271139,
+                "support": 53.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                14,
+                15
+              ],
+              [
+                0,
+                6,
+                16
+              ]
+            ]
+          },
+          "Bengali": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 1.0
+              },
+              "FAVOR": {
+                "precision": 0.8,
+                "recall": 0.6896551724137931,
+                "f1-score": 0.7407407407407407,
+                "support": 29.0
+              },
+              "NONE": {
+                "precision": 0.6666666666666666,
+                "recall": 0.8181818181818182,
+                "f1-score": 0.7346938775510204,
+                "support": 22.0
+              },
+              "accuracy": 0.7307692307692307,
+              "macro avg": {
+                "precision": 0.48888888888888893,
+                "recall": 0.5026123301985371,
+                "f1-score": 0.4918115394305871,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.7282051282051282,
+                "recall": 0.7307692307692307,
+                "f1-score": 0.7239374382231526,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                20,
+                9
+              ],
+              [
+                0,
+                4,
+                18
+              ]
+            ]
+          }
+        },
+        {
+          "Hindi": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.631578947368421,
+                "recall": 0.42857142857142855,
+                "f1-score": 0.5106382978723404,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 0.5151515151515151,
+                "recall": 0.7727272727272727,
+                "f1-score": 0.6181818181818182,
+                "support": 22.0
+              },
+              "accuracy": 0.5576923076923077,
+              "macro avg": {
+                "precision": 0.3822434875066454,
+                "recall": 0.4004329004329004,
+                "f1-score": 0.37627337201805283,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.558029689608637,
+                "recall": 0.5576923076923077,
+                "f1-score": 0.5364975450081833,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                12,
+                16
+              ],
+              [
+                0,
+                5,
+                17
+              ]
+            ]
+          },
+          "Bengali": {
+            "report": {
+              "AGAINST": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 2.0
+              },
+              "FAVOR": {
+                "precision": 0.42857142857142855,
+                "recall": 0.21428571428571427,
+                "f1-score": 0.2857142857142857,
+                "support": 28.0
+              },
+              "NONE": {
+                "precision": 0.39473684210526316,
+                "recall": 0.6818181818181818,
+                "f1-score": 0.5,
+                "support": 22.0
+              },
+              "accuracy": 0.40384615384615385,
+              "macro avg": {
+                "precision": 0.27443609022556387,
+                "recall": 0.2987012987012987,
+                "f1-score": 0.2619047619047619,
+                "support": 52.0
+              },
+              "weighted avg": {
+                "precision": 0.39777327935222667,
+                "recall": 0.40384615384615385,
+                "f1-score": 0.36538461538461536,
+                "support": 52.0
+              }
+            },
+            "matrix": [
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                6,
+                22
+              ],
+              [
+                0,
+                7,
+                15
+              ]
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "Hindi": {
+          "report": {
+            "AGAINST": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 5.0
+            },
+            "FAVOR": {
+              "precision": 0.5934065934065934,
+              "recall": 0.6352941176470588,
+              "f1-score": 0.6136363636363636,
+              "support": 85.0
+            },
+            "NONE": {
+              "precision": 0.5151515151515151,
+              "recall": 0.5074626865671642,
+              "f1-score": 0.5112781954887218,
+              "support": 67.0
+            },
+            "accuracy": 0.5605095541401274,
+            "macro avg": {
+              "precision": 0.36951936951936953,
+              "recall": 0.38091893473807437,
+              "f1-score": 0.3749715197083618,
+              "support": 157.0
+            },
+            "weighted avg": {
+              "precision": 0.5411128149981653,
+              "recall": 0.5605095541401274,
+              "f1-score": 0.5504122930371673,
+              "support": 157.0
+            }
+          },
+          "matrix": [
+            [
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              54,
+              31
+            ],
+            [
+              0,
+              33,
+              34
+            ]
+          ]
+        },
+        "Bengali": {
+          "report": {
+            "AGAINST": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 5.0
+            },
+            "FAVOR": {
+              "precision": 0.6419753086419753,
+              "recall": 0.611764705882353,
+              "f1-score": 0.6265060240963856,
+              "support": 85.0
+            },
+            "NONE": {
+              "precision": 0.5263157894736842,
+              "recall": 0.5970149253731343,
+              "f1-score": 0.5594405594405595,
+              "support": 67.0
+            },
+            "accuracy": 0.5859872611464968,
+            "macro avg": {
+              "precision": 0.3894303660385532,
+              "recall": 0.40292654375182907,
+              "f1-score": 0.39531552784564833,
+              "support": 157.0
+            },
+            "weighted avg": {
+              "precision": 0.5721723511420684,
+              "recall": 0.5859872611464968,
+              "f1-score": 0.5779333091128043,
+              "support": 157.0
+            }
+          },
+          "matrix": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              52,
+              33
+            ],
+            [
+              0,
+              27,
+              40
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
